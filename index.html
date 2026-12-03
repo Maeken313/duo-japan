@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duo Japan Tours</title>
+<meta name="description" content="Private tours of Kamakura, Yokohama and Tokyo with a Japanese–French couple. English and French.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Duo Japan · Private tours of Kamakura, Yokohama and Tokyo">
+<meta property="og:description" content="Private and group walking tours with a Japanese–French couple, in English and French.">
+<meta property="og:image" content="https://maeken313.github.io/duo-japan/img/og.jpg">
+<meta property="og:url" content="https://maeken313.github.io/duo-japan/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1d3a6b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Zen+Kaku+Gothic+New:wght@700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-occasion: warm, local, trustworthy; a travel poster for two hosts
+   IDEA the Enoden local-train ticket: each tour is a ticket, its stops a line of stations
+   PICTURE the two of us at Tsurugaoka Hachimangu, full width under the title; real photos on every ticket
+   COLOUR white ground, sea indigo fields, Enoden green support, torii vermilion accent
+   TYPE Zen Kaku Gothic New 900 display + Figtree text
+   LAYOUT title across the top, scene full width beneath; tickets in two columns, one on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1525);--ink:light-dark(#14213a,#eef2f8);--muted:light-dark(#4b5772,#a8b3c7);--line:light-dark(#dde3ee,#27334b);--panel:light-dark(#f2f5fa,#141f35);--indigo:#1d3a6b;--sea:light-dark(#1d3a6b,#9cb8ea);--green:light-dark(#2f7d55,#6cc596);--red:#e0452b;--redink:light-dark(#c2361f,#ff8a72);--sky1:light-dark(#bcd8f1,#14244a);--sky2:light-dark(#fdf1df,#2b3d6b);--far:light-dark(#c9d6e8,#33466f);--isle:light-dark(#3f7d63,#24503f);--water:light-dark(#2d5c9a,#1b3566);--water2:light-dark(#1d3a6b,#122650);--sand:light-dark(#efe3c8,#2a2f3d);--hill:light-dark(#2f6a4c,#1d4433)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Zen Kaku Gothic New",Figtree,sans-serif;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,52px);font-weight:900}
+h2{font-size:clamp(28px,3.6vw,40px);font-weight:900}
+h3{font-size:21px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+[data-lang=en] .fr,[data-lang=fr] .en{display:none!important}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.lead{font-size:17px;color:var(--muted);max-width:64ch;margin-top:12px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Zen Kaku Gothic New",sans-serif;font-weight:900;font-size:20px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-left:auto}
+.links a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 0}
+.links a:hover{color:var(--redink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px}
+.lang button{font:600 14px Figtree,sans-serif;border:0;background:none;color:var(--ink);padding:7px 12px;border-radius:99px;cursor:pointer;min-height:36px}
+.lang button[aria-pressed=true]{background:var(--indigo);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:99px;font:700 16px Figtree,sans-serif;text-decoration:none;border:2px solid var(--indigo);cursor:pointer;background:var(--indigo);color:#fff}
+.btn.ghost{background:transparent;color:var(--sea);border-color:currentColor}
+.btn:hover{filter:brightness(1.12)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.hero{padding-top:clamp(28px,4vw,56px);padding-bottom:0;padding-inline:0}
+.hero .wrap{padding-inline:max(5vw,16px)}
+.herotop{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:end}
+.hero p.lead{margin-top:16px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.fact{border-top:3px solid var(--indigo);padding-top:8px}
+.fact b{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:24px;white-space:nowrap}
+.fact span{font-size:14px;color:var(--muted)}
+.scene{display:block;width:100%;height:clamp(220px,30vw,380px);margin-top:28px}
+.heroimg{display:block;width:100%;height:clamp(300px,46vw,620px);object-fit:cover;object-position:50% 30%;margin-top:28px;background:var(--panel)}
+.timg{display:block;width:calc(100% + 44px);height:auto;max-width:none;margin:-20px -22px 4px;aspect-ratio:4/3;object-fit:cover;object-position:50% 62%;background:var(--panel)}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px}
+.gallery figure{margin:0}
+.gallery img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;background:var(--panel)}
+.gallery figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.uchi img{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
+.grp{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;margin-top:22px;align-items:start}
+.train{animation:ride 14s ease-in-out infinite alternate}
+@keyframes ride{from{transform:translateX(-60px)}to{transform:translateX(60px)}}
+@media(prefers-reduced-motion:reduce){.train{animation:none}html{scroll-behavior:auto}}
+.seaband{background:var(--indigo);color:#fff}
+.seaband .lead{color:#d6e2f6}
+.tickets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+.ticket{display:grid;grid-template-columns:54px minmax(0,1fr);background:var(--bg);color:var(--ink);border-radius:14px;overflow:hidden;box-shadow:0 1px 0 var(--line)}
+.stub{background:var(--c);display:flex;align-items:center;justify-content:center;border-right:2px dashed color-mix(in srgb,var(--bg) 70%,transparent)}
+.stub span{writing-mode:vertical-rl;color:#fff;font:700 14px Figtree,sans-serif;letter-spacing:.06em}
+.tbody{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px}
+.tmeta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--muted)}
+.tmeta b{color:var(--ink);font-weight:600}
+.stops{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;row-gap:10px}
+.stops li{position:relative;padding:18px 16px 0 0;font-size:14px;font-weight:600}
+.stops li::before{content:"";position:absolute;left:0;top:2px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--c);z-index:1}
+.stops li::after{content:"";position:absolute;left:6px;right:0;top:7px;height:3px;background:var(--c)}
+.stops li:last-child::after{display:none}
+.price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:auto;padding-top:6px}
+.price div{background:var(--panel);border-radius:10px;padding:8px 12px}
+.price small{display:block;color:var(--muted);font-size:13px}
+.price b{font-family:"Zen Kaku Gothic New",sans-serif;font-size:22px;white-space:nowrap}
+.tbody .btn{align-self:flex-start;min-height:44px;font-size:15px}
+.note{font-size:14px;color:var(--muted)}
+.seaband .note{color:#c9d7ef}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:26px}
+.card{background:var(--panel);border-radius:14px;padding:22px}
+.card .tag{display:inline-block;font-weight:700;color:#fff;background:var(--c,var(--indigo));border-radius:99px;padding:3px 12px;font-size:15px;white-space:nowrap;margin-bottom:10px}
+.card p{margin-top:8px;color:var(--muted)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:26px}
+ul.plain{margin:10px 0 0;padding-left:20px}
+ul.plain li{margin:6px 0}
+table{border-collapse:collapse;width:100%;margin-top:12px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--muted);font-weight:600}
+td.n{white-space:nowrap;font-weight:700;text-align:right}
+.route{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative}
+.route::before{content:"";position:absolute;left:12px;right:12px;top:15px;height:6px;border-radius:3px;background:var(--green)}
+.route li{position:relative;padding-top:44px}
+.route li::before{content:"";position:absolute;left:0;top:4px;width:28px;height:28px;border-radius:50%;background:var(--bg);border:6px solid var(--green)}
+.route h3{font-size:19px}
+.route p{color:var(--muted);margin-top:6px;font-size:15px}
+.people{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:26px}
+.person{display:grid;grid-template-columns:96px minmax(0,1fr);gap:18px;align-items:start}
+.avatar{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:50% 20%;background:var(--panel)}
+.person .langs{font-size:14px;font-weight:700;color:var(--sea);margin-top:4px}
+.person p{margin-top:8px;color:var(--muted)}
+.uchi{margin-top:22px;display:flex;gap:14px;align-items:center;color:var(--muted)}
+.uchi svg{flex:none;width:64px;height:48px}
+.book{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;margin-top:26px;align-items:start}
+form{display:grid;gap:18px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:14px}
+legend{font-family:"Zen Kaku Gothic New",sans-serif;font-weight:700;font-size:20px;margin-bottom:6px}
+.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+label .req{color:var(--redink)}
+input,select,textarea{font:16px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1.5px solid color-mix(in srgb,var(--ink) 30%,transparent);border-radius:10px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:96px;resize:vertical}
+.choice{display:flex;flex-wrap:wrap;gap:8px}
+.choice label{display:flex;align-items:center;gap:8px;font-weight:600;border:1.5px solid var(--line);border-radius:10px;padding:10px 14px;min-height:46px;cursor:pointer}
+.choice input{width:20px;height:20px;min-height:0;margin:0;accent-color:var(--indigo)}
+.choice label:has(input:checked){border-color:var(--indigo);background:var(--panel)}
+.est{position:sticky;top:84px;background:var(--indigo);color:#fff;border-radius:16px;padding:22px}
+.est h3{color:#fff}
+.est .total{font:900 clamp(34px,4vw,46px)/1.05 "Zen Kaku Gothic New",sans-serif;margin:10px 0 4px;white-space:nowrap}
+.est dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;margin:14px 0 0;font-size:15px}
+.est dd{margin:0;text-align:right;white-space:nowrap;font-weight:700}
+.est dt{color:#d6e2f6}
+.est .who{margin-top:14px;padding-top:12px;border-top:1px solid #ffffff40;font-size:15px}
+.est .warn{margin-top:10px;background:#ffffff1f;border-radius:10px;padding:10px 12px;font-size:14px}
+.err{color:var(--redink);font-weight:600;font-size:15px}
+.done{background:var(--panel);border-radius:14px;padding:22px;display:grid;gap:12px}
+.done pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;font:14px/1.5 ui-monospace,Menlo,monospace;max-height:320px;overflow:auto}
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 32px;margin-top:22px}
+.faq h3{font-size:18px}
+.faq p{margin-top:6px;color:var(--muted)}
+footer{background:var(--indigo);color:#dfe7f5}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+footer h3{color:#fff}
+footer dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:10px 0 0;font-size:14px}
+footer dt{color:#aebfdc}
+footer dd{margin:0}
+footer .mail{font-size:20px;font-weight:700;color:#fff;overflow-wrap:anywhere}
+@media(max-width:900px){.herotop{grid-template-columns:minmax(0,1fr)}.est{position:static}.book{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.tickets,.two,.people,.faq,.grp,footer .wrap{grid-template-columns:minmax(0,1fr)}.cols3{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr))}.route::before{display:none}.links{order:3;width:100%;margin-left:0;overflow-x:auto;flex-wrap:nowrap}.links a{flex:none}.lang{margin-left:auto}}
+@media(max-width:520px){.row,.facts{grid-template-columns:minmax(0,1fr)}.fact b{font-size:22px}.person{grid-template-columns:64px minmax(0,1fr)}.avatar{width:64px;height:64px}.route{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav>
+ <div class="wrap">
+  <a class="logo" href="#top"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1d3a6b"/><circle cx="25" cy="32" r="13" fill="#fff"/><circle cx="39" cy="32" r="13" fill="#e0452b" fill-opacity=".92"/></svg>Duo Japan</a>
+  <div class="links">
+   <a href="#tours"><span class="en">Tours</span><span class="fr">Visites</span></a>
+   <a href="#groups"><span class="en">Groups</span><span class="fr">Groupes</span></a>
+   <a href="#how"><span class="en">How it works</span><span class="fr">Comment ça marche</span></a>
+   <a href="#about"><span class="en">About us</span><span class="fr">Qui sommes-nous</span></a>
+   <a href="#faq">FAQ</a>
+   <a href="#book"><span class="en">Book</span><span class="fr">Réserver</span></a>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+   <button type="button" id="l-en" data-l="en" aria-pressed="true">EN</button>
+   <button type="button" id="l-fr" data-l="fr" aria-pressed="false">FR</button>
+  </div>
+ </div>
+</nav>
+
+<header class="band hero" id="top">
+ <div class="wrap">
+  <div class="herotop">
+   <div>
+    <h1><span class="en">Private tours of Kamakura, Yokohama and Tokyo with a Japanese–French couple</span><span class="fr">Visites privées de Kamakura, Yokohama et Tokyo avec un couple franco-japonais</span></h1>
+    <p class="lead"><span class="en">Ken grew up in Japan and lives in Kamakura. Janna is French and a historian. We show you the Japan we live in every day, in English or in French, at your pace.</span><span class="fr">Ken a grandi au Japon et vit à Kamakura. Janna est française et historienne. Nous vous montrons le Japon que nous vivons au quotidien, en français ou en anglais, à votre rythme.</span></p>
+    <div class="cta">
+     <a class="btn" href="#tours"><span class="en">See the tours</span><span class="fr">Voir les visites</span></a>
+     <a class="btn ghost" href="#book"><span class="en">Request a date</span><span class="fr">Demander une date</span></a>
+    </div>
+   </div>
+   <div class="facts">
+    <div class="fact"><b>¥45,000</b><span class="en">from, per group per day</span><span class="fr">à partir de, par groupe et par jour</span></div>
+    <div class="fact"><b>1–15</b><span class="en">guests, private or group</span><span class="fr">voyageurs, en privé ou en groupe</span></div>
+    <div class="fact"><b>EN · FR</b><span class="en">English and French</span><span class="fr">français et anglais</span></div>
+   </div>
+  </div>
+ </div>
+ <img class="heroimg" src="img/hero.jpg" width="2000" height="1500" alt="Ken and Janna by the lotus pond at Tsurugaoka Hachimangū, Kamakura">
+</header>
+
+<section class="band seaband" id="tours">
+ <div class="wrap">
+  <h2><span class="en">Our tours</span><span class="fr">Nos visites</span></h2>
+  <p class="lead"><span class="en">Every tour is private: only your group, 1 to 4 guests. Prices are per group, not per person. Ken guides in English, Janna in French and English, or book both of us with the Duo option.</span><span class="fr">Chaque visite est privée : seulement votre groupe, de 1 à 4 personnes. Les prix sont par groupe, pas par personne. Ken guide en anglais, Janna en français et en anglais, ou réservez-nous tous les deux avec l’option Duo.</span></p>
+  <div class="tickets" id="tickets"></div>
+  <p class="note" style="margin-top:18px"><span class="en">5 to 15 guests? See our group prices below. Times are a guide; we adjust the day to you.</span><span class="fr">De 5 à 15 personnes ? Voir nos tarifs groupes plus bas. Les horaires sont indicatifs, nous adaptons la journée à vous.</span></p>
+ </div>
+</section>
+
+<section class="band" id="options">
+ <div class="wrap">
+  <h2><span class="en">Options and who guides you</span><span class="fr">Options et qui vous guide</span></h2>
+  <div class="cols3">
+   <div class="card" style="--c:var(--red)"><span class="tag">+¥12,000</span><h3><span class="en">Duo: both of us</span><span class="fr">Duo : nous deux</span></h3><p><span class="en">Ken and Janna guide you together all day. Two languages and two points of view: the local who grew up here and the historian who chose Japan.</span><span class="fr">Ken et Janna vous guident ensemble toute la journée. Deux langues et deux regards : celui qui a grandi ici et l’historienne qui a choisi le Japon.</span></p></div>
+   <div class="card" style="--c:#2f7d55"><span class="tag">+¥15,000</span><h3><span class="en">Film and photos of your day</span><span class="fr">Film et photos de votre journée</span></h3><p><span class="en">Ken worked as a video creator for five years. He films your day and sends a one-minute film and about 30 edited photos within 7 days. Needs Ken on the tour.</span><span class="fr">Ken a été vidéaste pendant cinq ans. Il filme votre journée et vous envoie un film d’une minute et une trentaine de photos retouchées sous 7 jours. Ken doit être présent.</span></p></div>
+   <div class="card"><span class="tag">+¥15,000</span><h3><span class="en">Dinner together</span><span class="fr">Dîner ensemble</span></h3><p><span class="en">We stay until about 20:00 and take you to an izakaya or restaurant we book for your tastes. Meals are paid on the spot, including your guide’s.</span><span class="fr">Nous restons jusqu’à 20 h environ et vous emmenons dans un izakaya ou un restaurant réservé selon vos goûts. Les repas se règlent sur place, y compris celui du guide.</span></p></div>
+  </div>
+  <div class="two">
+   <div>
+    <h3><span class="en">Who guides in which language</span><span class="fr">Qui guide dans quelle langue</span></h3>
+    <div class="scroll"><table>
+     <thead><tr><th><span class="en">Guide</span><span class="fr">Guide</span></th><th><span class="en">Languages</span><span class="fr">Langues</span></th></tr></thead>
+     <tbody>
+      <tr><td>Ken</td><td><span class="en">English, Japanese</span><span class="fr">anglais, japonais</span></td></tr>
+      <tr><td>Janna</td><td><span class="en">French, English</span><span class="fr">français, anglais</span></td></tr>
+      <tr><td>Duo</td><td><span class="en">French, English, Japanese</span><span class="fr">français, anglais, japonais</span></td></tr>
+     </tbody>
+    </table></div>
+    <p class="note" style="margin-top:10px"><span class="en">We always tell you who is guiding before you pay.</span><span class="fr">Nous vous disons toujours qui vous guide avant le paiement.</span></p>
+   </div>
+   <div>
+    <h3><span class="en">Included and not included</span><span class="fr">Compris et non compris</span></h3>
+    <ul class="plain">
+     <li><span class="en">Included: your guide all day, planning by message before your trip, restaurant suggestions and bookings, your guide’s own transport.</span><span class="fr">Compris : votre guide toute la journée, la préparation par message avant votre voyage, les suggestions et réservations de restaurants, les transports du guide.</span></li>
+     <li><span class="en">Not included: your transport (about ¥1,000 per person per day), meals (lunch about ¥1,500 to ¥3,000 per person) and your guide’s lunch, entrance fees (a few hundred yen per temple in Kamakura).</span><span class="fr">Non compris : vos transports (environ 1 000 ¥ par personne et par jour), les repas (déjeuner environ 1 500 à 3 000 ¥ par personne) et le déjeuner du guide, les entrées (quelques centaines de yens par temple à Kamakura).</span></li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="groups" style="background:var(--panel)">
+ <div class="wrap">
+  <h2><span class="en">Groups of 5 to 15</span><span class="fr">Groupes de 5 à 15 personnes</span></h2>
+  <p class="lead"><span class="en">Walking tours for friends, families, schools and companies, on any of the routes above. We have already guided a group of twelve. Group prices are per person.</span><span class="fr">Des visites à pied pour amis, familles, écoles et entreprises, sur tous les parcours ci-dessus. Nous avons déjà guidé un groupe de douze personnes. Les tarifs groupes sont par personne.</span></p>
+  <div class="grp">
+   <div class="scroll"><table>
+    <thead><tr><th></th><th style="text-align:right">Kamakura, Yokohama</th><th style="text-align:right">Tokyo</th></tr></thead>
+    <tbody>
+     <tr><td><span class="en">Half day, about 3 h</span><span class="fr">Demi-journée, 3 h environ</span></td><td class="n">¥5,000</td><td class="n">¥6,000</td></tr>
+     <tr><td><span class="en">Full day, about 6–7 h</span><span class="fr">Journée, 6 à 7 h environ</span></td><td class="n">¥8,000</td><td class="n">¥9,000</td></tr>
+    </tbody>
+   </table></div>
+   <ul class="plain" style="margin-top:4px">
+    <li><span class="en">Per person. Minimum per group: ¥30,000 for a half day, ¥55,000 for a full day.</span><span class="fr">Par personne. Minimum par groupe : 30 000 ¥ la demi-journée, 55 000 ¥ la journée.</span></li>
+    <li><span class="en">11 guests or more: both of us guide you, at no extra cost.</span><span class="fr">À partir de 11 personnes : nous guidons à deux, sans supplément.</span></li>
+    <li><span class="en">We book group lunches in advance. Companies and schools can pay by bank transfer against an invoice.</span><span class="fr">Nous réservons les déjeuners de groupe à l’avance. Entreprises et écoles peuvent payer par virement sur facture.</span></li>
+    <li><span class="en">More than 15 guests: write to us.</span><span class="fr">Plus de 15 personnes : écrivez-nous.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="how">
+ <div class="wrap">
+  <h2><span class="en">How booking works</span><span class="fr">Comment réserver</span></h2>
+  <ol class="route">
+   <li><h3><span class="en">Send a request</span><span class="fr">Envoyez une demande</span></h3><p><span class="en">Choose a tour and a date in the form below. Nothing to pay yet.</span><span class="fr">Choisissez une visite et une date dans le formulaire. Rien à payer pour l’instant.</span></p></li>
+   <li><h3><span class="en">We confirm in 24 hours</span><span class="fr">Réponse sous 24 h</span></h3><p><span class="en">We reply with the plan for your day and who will guide you.</span><span class="fr">Nous vous envoyons le programme de votre journée et le nom de votre guide.</span></p></li>
+   <li><h3><span class="en">Pay securely</span><span class="fr">Paiement sécurisé</span></h3><p><span class="en">We send a Stripe card payment link. Pay within 3 days to confirm.</span><span class="fr">Nous envoyons un lien de paiement par carte Stripe. Payez sous 3 jours pour confirmer.</span></p></li>
+   <li><h3><span class="en">See you in Japan</span><span class="fr">À bientôt au Japon</span></h3><p><span class="en">We meet at your hotel or a nearby station and the day begins.</span><span class="fr">Rendez-vous à votre hôtel ou à une gare proche, et la journée commence.</span></p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="about">
+ <div class="wrap">
+  <h2><span class="en">About us</span><span class="fr">Qui sommes-nous</span></h2>
+  <div class="people">
+   <div class="person"><img class="avatar" src="img/ken-face.jpg" width="240" height="240" alt="Ken at Tsurugaoka Hachimangū"><div><h3>Ken</h3><p class="langs"><span class="en">English, Japanese</span><span class="fr">anglais, japonais</span></p><p><span class="en">Born in Fukuoka, living in Kamakura. A professional dancer for twenty years and a radio host on FM Shonan, Ken has performed on streets from Cambodia to Australia. Before guiding he spent five years making videos for local shops, restaurants and artists, so he knows where the locals eat.</span><span class="fr">Né à Fukuoka, il vit à Kamakura. Danseur professionnel depuis vingt ans et animateur radio sur FM Shonan, Ken s’est produit dans la rue du Cambodge à l’Australie. Avant de guider, il a passé cinq ans à filmer commerces, restaurants et artistes du coin : il sait où mangent les habitants.</span></p></div></div>
+   <div class="person"><img class="avatar" src="img/janna-face.jpg" width="240" height="240" alt="Janna in Kamakura"><div><h3>Janna</h3><p class="langs"><span class="en">French, English</span><span class="fr">français, anglais</span></p><p><span class="en">From France, with a master’s degree in history on Japan and Korea. Janna teaches French in Yokohama and loves the stories behind a place: why a temple stands where it does, and who walked these streets before us. She remembers what surprised her when she arrived, and tells you before it surprises you.</span><span class="fr">Française, titulaire d’un master d’histoire sur le Japon et la Corée. Janna enseigne le français à Yokohama et adore les histoires derrière les lieux : pourquoi un temple est là, et qui marchait dans ces rues avant nous. Elle se souvient de ce qui l’a surprise à son arrivée, et vous le dit avant que cela vous surprenne.</span></p></div></div>
+  </div>
+  <div class="uchi"><img src="img/uchi.jpg" width="600" height="800" alt="Uchi the Shiba Inu on the Shonan coast at sunset"><p><span class="en">And Uchi, our Shiba Inu, who came to Japan with Janna. She sends her regards.</span><span class="fr">Et Uchi, notre shiba inu, arrivée au Japon avec Janna. Elle vous salue.</span></p></div>
+  <div class="gallery">
+   <figure><img src="img/duo.jpg" loading="lazy" alt="Ken and Janna on the red bridge at Tsurugaoka Hachimangū"><figcaption><span class="en">Tsurugaoka Hachimangū, Kamakura</span><span class="fr">Tsurugaoka Hachimangū, Kamakura</span></figcaption></figure>
+   <figure><img src="img/lotus.jpg" loading="lazy" alt="Ken and Janna by the lotus pond at sunset"><figcaption><span class="en">The lotus pond in summer</span><span class="fr">L’étang aux lotus en été</span></figcaption></figure>
+   <figure><img src="img/cafe.jpg" loading="lazy" alt="Janna and Uchi at lunch on a terrace in Yokohama"><figcaption><span class="en">Lunch in Yokohama, with Uchi</span><span class="fr">Déjeuner à Yokohama, avec Uchi</span></figcaption></figure>
+   <figure><img src="img/yokohama2.jpg" loading="lazy" alt="Ken and Janna on Ōsanbashi pier in Yokohama"><figcaption><span class="en">Ōsanbashi pier, Yokohama</span><span class="fr">Le quai d’Ōsanbashi, Yokohama</span></figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="book" style="background:var(--panel)">
+ <div class="wrap">
+  <h2><span class="en">Request your date</span><span class="fr">Demandez votre date</span></h2>
+  <p class="lead"><span class="en">No payment now. We reply within 24 hours with the plan and a secure payment link.</span><span class="fr">Aucun paiement maintenant. Nous répondons sous 24 h avec le programme et un lien de paiement sécurisé.</span></p>
+  <div class="book">
+   <div id="formbox">
+   <form id="f" novalidate>
+    <fieldset>
+     <legend><span class="en">Your tour</span><span class="fr">Votre visite</span></legend>
+     <label for="tour"><span><span class="en">Tour</span><span class="fr">Visite</span> <span class="req">*</span></span><select id="tour" name="tour"></select></label>
+     <div class="row">
+      <label for="date"><span><span class="en">Preferred date</span><span class="fr">Date souhaitée</span> <span class="req">*</span></span><input type="date" id="date" name="date"></label>
+      <label for="date2"><span class="en">Backup date</span><span class="fr">Date de secours</span><input type="date" id="date2" name="date2"></label>
+     </div>
+     <div class="row">
+      <label for="adults"><span><span class="en">Adults</span><span class="fr">Adultes</span> <span class="req">*</span></span><input type="number" id="adults" name="adults" min="1" max="15" value="2" inputmode="numeric"></label>
+      <label for="kids"><span class="en">Children (age in requests)</span><span class="fr">Enfants (âge dans les demandes)</span><input type="number" id="kids" name="kids" min="0" max="15" value="0" inputmode="numeric"></label>
+     </div>
+     <div id="lenrow" hidden><p style="font-weight:600;font-size:15px;margin-bottom:6px"><span class="en">Group tour length</span><span class="fr">Durée de la visite de groupe</span></p>
+      <div class="choice"><label><input type="radio" name="len" id="len-full" value="full" checked><span class="en">Full day</span><span class="fr">Journée</span></label><label><input type="radio" name="len" id="len-half" value="half"><span class="en">Half day</span><span class="fr">Demi-journée</span></label></div></div>
+     <div><p style="font-weight:600;font-size:15px;margin-bottom:6px"><span class="en">Tour language</span><span class="fr">Langue de la visite</span> <span class="req" style="color:var(--redink)">*</span></p>
+      <div class="choice"><label><input type="radio" name="tl" id="tl-en" value="English" checked>English</label><label><input type="radio" name="tl" id="tl-fr" value="Français">Français</label></div></div>
+     <div><p style="font-weight:600;font-size:15px;margin-bottom:6px"><span class="en">Options</span><span class="fr">Options</span></p>
+      <div class="choice"><label><input type="checkbox" id="o-duo">Duo +¥12,000</label><label><input type="checkbox" id="o-film"><span class="en">Film and photos +¥15,000</span><span class="fr">Film et photos +¥15,000</span></label><label><input type="checkbox" id="o-dinner"><span class="en">Dinner +¥15,000</span><span class="fr">Dîner +¥15,000</span></label></div></div>
+     <div><p style="font-weight:600;font-size:15px;margin-bottom:6px"><span class="en">How much do you like to walk?</span><span class="fr">Combien aimez-vous marcher ?</span></p>
+      <div class="choice"><label><input type="radio" name="walk" id="w-1" value="lots"><span class="en">A lot</span><span class="fr">Beaucoup</span></label><label><input type="radio" name="walk" id="w-2" value="normal" checked><span class="en">Normal</span><span class="fr">Normal</span></label><label><input type="radio" name="walk" id="w-3" value="little"><span class="en">Very little</span><span class="fr">Très peu</span></label></div></div>
+    </fieldset>
+    <fieldset>
+     <legend><span class="en">About you</span><span class="fr">Vos coordonnées</span></legend>
+     <div class="row">
+      <label for="name"><span><span class="en">Full name</span><span class="fr">Nom et prénom</span> <span class="req">*</span></span><input id="name" name="name" autocomplete="name"></label>
+      <label for="email"><span>Email <span class="req">*</span></span><input type="email" id="email" name="email" autocomplete="email"></label>
+     </div>
+     <div class="row">
+      <label for="wa">WhatsApp<input id="wa" name="wa" autocomplete="tel" inputmode="tel"></label>
+      <label for="hotel"><span class="en">Where you stay (area or hotel)</span><span class="fr">Où vous logez (quartier ou hôtel)</span><input id="hotel" name="hotel"></label>
+     </div>
+     <label for="diet"><span class="en">Allergies or diet (vegetarian, halal…)</span><span class="fr">Allergies ou régime (végétarien, halal…)</span><input id="diet" name="diet"></label>
+     <label for="req"><span class="en">Special requests: places, food, interests, children’s ages</span><span class="fr">Demandes : lieux, cuisine, centres d’intérêt, âge des enfants</span><textarea id="req" name="req"></textarea></label>
+     <label for="src"><span class="en">How did you find us?</span><span class="fr">Comment nous avez-vous connus ?</span><select id="src" name="src"><option>Instagram</option><option>YouTube</option><option>Google</option><option id="src-friend"></option><option id="src-other"></option></select></label>
+     <label class="choice" style="display:flex" for="agree"><input type="checkbox" id="agree"><span><span class="en">I have read the cancellation policy</span><span class="fr">J’ai lu les conditions d’annulation</span> <span class="req">*</span></span></label>
+    </fieldset>
+    <p class="err" id="err" role="alert"></p>
+    <button class="btn" type="submit" style="justify-self:start"><span class="en">Prepare my request</span><span class="fr">Préparer ma demande</span></button>
+   </form>
+   </div>
+   <aside class="est" aria-live="polite">
+    <h3><span class="en">Your estimate</span><span class="fr">Votre estimation</span></h3>
+    <div class="total" id="total">¥45,000</div>
+    <div style="font-size:14px;color:#d6e2f6"><span class="en">per group, paid after we confirm</span><span class="fr">par groupe, payé après notre confirmation</span></div>
+    <dl id="lines"></dl>
+    <div class="who" id="who"></div>
+    <div class="warn" id="warn" hidden></div>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="policy">
+ <div class="wrap two" style="margin-top:0">
+  <div>
+   <h2><span class="en">Cancellation policy</span><span class="fr">Conditions d’annulation</span></h2>
+   <div class="scroll"><table>
+    <thead><tr><th><span class="en">If you cancel</span><span class="fr">Si vous annulez</span></th><th style="text-align:right"><span class="en">Fee</span><span class="fr">Frais</span></th></tr></thead>
+    <tbody>
+     <tr><td><span class="en">15 days or more before</span><span class="fr">15 jours ou plus avant</span></td><td class="n"><span class="en">Free*</span><span class="fr">Gratuit*</span></td></tr>
+     <tr><td><span class="en">14 to 4 days before</span><span class="fr">De 14 à 4 jours avant</span></td><td class="n">50%</td></tr>
+     <tr><td><span class="en">3 days before to the day</span><span class="fr">De 3 jours avant au jour même</span></td><td class="n">100%</td></tr>
+    </tbody>
+   </table></div>
+   <p class="note" style="margin-top:8px"><span class="en">*Only the card processing fee is kept.</span><span class="fr">*Seuls les frais de paiement par carte sont retenus.</span></p>
+  </div>
+  <div>
+   <h3 style="margin-top:6px"><span class="en">When plans change</span><span class="fr">Quand les plans changent</span></h3>
+   <ul class="plain">
+    <li><span class="en">Natural disaster, cancelled flight or weather warning: new date, or full refund minus the card fee.</span><span class="fr">Catastrophe naturelle, vol annulé ou alerte météo : nouvelle date, ou remboursement total moins les frais de carte.</span></li>
+    <li><span class="en">If we cannot guide you: new date or full refund.</span><span class="fr">Si nous ne pouvons pas vous guider : nouvelle date ou remboursement total.</span></li>
+    <li><span class="en">Duo booked but only one of us can come: we refund the ¥12,000 Duo fee.</span><span class="fr">Duo réservé mais un seul de nous peut venir : nous remboursons les 12 000 ¥ de l’option Duo.</span></li>
+    <li><span class="en">French tour and Janna cannot come: new date or full refund.</span><span class="fr">Visite en français et Janna ne peut pas venir : nouvelle date ou remboursement total.</span></li>
+    <li><span class="en">Rain: the tour goes ahead on a route with more indoor stops.</span><span class="fr">Pluie : la visite a lieu, avec un parcours plus abrité.</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="faq" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>FAQ</h2>
+  <div class="faq">
+   <div><h3><span class="en">Where do we meet?</span><span class="fr">Où se retrouve-t-on ?</span></h3><p><span class="en">At your hotel lobby in Kamakura or Yokohama, or at a station on the route. Tokyo tours start at a station near your hotel.</span><span class="fr">Dans le hall de votre hôtel à Kamakura ou Yokohama, ou à une gare du parcours. À Tokyo, nous partons d’une gare proche de votre hôtel.</span></p></div>
+   <div><h3><span class="en">Can we bring children?</span><span class="fr">Peut-on venir avec des enfants ?</span></h3><p><span class="en">Yes. Tell us their ages and we plan shorter walks and the right food stops.</span><span class="fr">Oui. Indiquez leur âge et nous prévoyons des marches plus courtes et les bonnes pauses.</span></p></div>
+   <div><h3><span class="en">Can we change the route?</span><span class="fr">Peut-on changer le parcours ?</span></h3><p><span class="en">Always. Every tour is a starting point; we shape the day with you by message before you arrive.</span><span class="fr">Toujours. Chaque visite est une base ; nous construisons la journée avec vous par message avant votre arrivée.</span></p></div>
+   <div><h3><span class="en">Can you plan several days?</span><span class="fr">Pouvez-vous organiser plusieurs jours ?</span></h3><p><span class="en">Yes. Choose “Your own day” and tell us your dates. For trips far from Kamakura, you also cover our train and lodging.</span><span class="fr">Oui. Choisissez « Votre journée sur mesure » et donnez-nous vos dates. Loin de Kamakura, nos trains et notre hébergement sont à votre charge.</span></p></div>
+  </div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <div>
+   <a class="logo" href="#top" style="color:#fff"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#fff"/><circle cx="25" cy="32" r="13" fill="#1d3a6b"/><circle cx="39" cy="32" r="13" fill="#e0452b" fill-opacity=".92"/></svg>Duo Japan</a>
+   <p style="margin-top:14px"><span class="en">Private tours in Kamakura, Yokohama and Tokyo. Write to us any time:</span><span class="fr">Visites privées à Kamakura, Yokohama et Tokyo. Écrivez-nous :</span></p>
+   <p class="mail" id="mail"></p>
+   <p style="margin-top:18px"><a class="btn" href="#book" style="background:#fff;color:#1d3a6b;border-color:#fff"><span class="en">Request a date</span><span class="fr">Demander une date</span></a></p>
+  </div>
+  <div>
+   <h3 style="font-size:17px">特定商取引法に基づく表記 / Legal notice</h3>
+   <dl>
+    <dt>販売事業者</dt><dd>前田 健太郎（Duo Japan）</dd>
+    <dt>所在地・電話番号</dt><dd>ご請求があれば遅滞なく開示します</dd>
+    <dt>連絡先</dt><dd id="mail2"></dd>
+    <dt>販売価格</dt><dd>各ツアーに表示（税込・グループ料金）</dd>
+    <dt>支払方法・時期</dt><dd>クレジットカード（Stripe）、予約確認後3日以内</dd>
+    <dt>提供時期</dt><dd>ご予約のツアー実施日</dd>
+    <dt>キャンセル</dt><dd>上記のキャンセルポリシーに準じます</dd>
+   </dl>
+   <p style="margin-top:14px;font-size:13px">© 2026 Duo Japan</p>
+  </div>
+ </div>
+</footer>
+
+<script>
+{
+const EMAIL = "duojapan.tours@gmail.com";
+const C = {kamakura:"#2f7d55", yokohama:"#3a6fc4", tokyo:"#e0452b"};
+const AREA = {kamakura:{en:"Kamakura",fr:"Kamakura"}, yokohama:{en:"Yokohama",fr:"Yokohama"}, tokyo:{en:"Tokyo",fr:"Tokyo"}};
+const L = (en, fr) => ({en, fr});
+const TOURS = [
+ {id:"kamakura-classic", area:"kamakura", img:"kamakura.jpg", alt:"Ken and Janna on the steps of Tsurugaoka Hachimangū", t:L("Kamakura classic","Kamakura classique"), d:L("The Great Buddha, Hase-dera’s hillside temple above the bay, a ride on the little Enoden train and the great shrine at the heart of the old samurai capital.","Le Grand Bouddha, le temple Hase-dera au-dessus de la baie, un trajet dans le petit train Enoden et le grand sanctuaire au cœur de l’ancienne capitale des samouraïs."), s:["Hase","Kōtoku-in",L("Hase-dera","Hase-dera"),"Enoden",L("Lunch","Déjeuner"),"Komachi-dōri","Tsurugaoka Hachimangū"], time:"9:30–16:30", w:L("Easy","Facile"), p:[45000,52000]},
+ {id:"zen-kita-kamakura", area:"kamakura", img:"zen.jpg", alt:"Janna under the red gates of Sasuke Inari", t:L("Zen temples and hidden hill shrines","Temples zen et sanctuaires cachés"), d:L("Quiet Zen temples in wooded valleys, then the forest trail over the hills to Zeniarai Benten, where people wash their coins for luck, and the tunnel of red gates at Sasuke Inari. Loveliest in June for hydrangeas and late November for maples.","Des temples zen paisibles au creux de vallées boisées, puis le sentier forestier jusqu’à Zeniarai Benten, où l’on lave ses pièces pour la chance, et le tunnel de portiques rouges de Sasuke Inari. Magnifique en juin (hortensias) et fin novembre (érables)."), s:["Kita-Kamakura","Engaku-ji","Meigetsu-in",L("Lunch","Déjeuner"),L("Forest trail","Sentier forestier"),"Zeniarai Benten","Sasuke Inari"], time:"9:30–16:30", w:L("Moderate, some stairs","Modéré, quelques marches"), p:[45000,52000]},
+ {id:"enoshima-shonan", area:"kamakura", img:"enoshima.jpg", alt:"Sunset behind Mount Fuji from the Shonan coast", t:L("Enoshima and the Shōnan coast","Enoshima et la côte du Shōnan"), d:L("The Enoden along the sea, the island of Enoshima with its shrines and sea caves, shirasu by the water, and the sunset over the bay with Mount Fuji when the sky is clear.","L’Enoden le long de la mer, l’île d’Enoshima avec ses sanctuaires et ses grottes marines, des shirasu face à l’eau, et le coucher de soleil sur la baie avec le mont Fuji par temps clair."), s:["Kamakura","Enoden","Kamakura-kōkōmae","Enoshima",L("Sea caves","Grottes marines"),L("Shirasu lunch","Déjeuner shirasu"),L("Sunset","Coucher de soleil")], time:"10:00–17:00", w:L("Moderate, island stairs","Modéré, escaliers sur l’île"), p:[45000,52000]},
+ {id:"yokohama-port", area:"yokohama", img:"yokohama.jpg", alt:"The gate of Yokohama Chinatown", t:L("Yokohama, the port that opened Japan","Yokohama, le port qui a ouvert le Japon"), d:L("A classical garden of old farmhouses and a pagoda, the Western houses on the Bluff from the 1860s port days, lunch in Chinatown and the red-brick warehouses on the harbour.","Un jardin classique de vieilles fermes et d’une pagode, les maisons occidentales de la colline du Bluff, héritage du port ouvert en 1859, un déjeuner à Chinatown et les entrepôts de briques rouges sur le port."), s:["Sankei-en",L("Yamate Bluff","Colline de Yamate"),"Motomachi",L("Chinatown lunch","Déjeuner à Chinatown"),"Akarenga","Minato Mirai"], time:"9:30–16:30", w:L("Easy","Facile"), p:[45000,52000]},
+ {id:"old-tokyo", area:"tokyo", img:"tokyo.jpg", alt:"Ken and Janna at night in Asakusa", t:L("Old Tokyo, from Yanaka to Asakusa","Le vieux Tokyo, de Yanaka à Asakusa"), d:L("The lanes and temples of Yanaka, one of the few old districts that survived the 1923 earthquake and the war, Nezu shrine’s tunnel of red gates, Ueno, and Sensō-ji, Tokyo’s oldest temple.","Les ruelles et temples de Yanaka, l’un des rares quartiers anciens épargnés par le séisme de 1923 et la guerre, le tunnel de portiques rouges du sanctuaire Nezu, Ueno, et le Sensō-ji, le plus vieux temple de Tokyo."), s:["Yanaka","Nezu-jinja",L("Lunch","Déjeuner"),"Ueno","Asakusa","Sensō-ji"], time:"9:30–16:30", w:L("Easy","Facile"), p:[48000,55000]},
+ {id:"own-day", area:"tokyo", custom:true, img:"ownday.jpg", alt:"Ken and Janna on the red bridge in Kamakura", t:L("Your own day","Votre journée sur mesure"), d:L("Tell us what you love: food, crafts, gardens, history, a day built around children. We design the route with you before you arrive. Several days are possible too.","Dites-nous ce que vous aimez : cuisine, artisanat, jardins, histoire, une journée pensée pour les enfants. Nous créons le parcours avec vous avant votre arrivée. Plusieurs jours sont possibles."), s:["Kamakura","Yokohama","Tokyo"], time:"9:30–16:30", w:L("Your choice","À votre choix"), p:[45000,52000], p2:[48000,55000]}
+];
+const T = {
+ en:{g12:"1–2 guests", g34:"3–4 guests", book:"Book this tour", hours:"Hours", walk:"Walking", kan:"Kamakura, Yokohama", tok:"Tokyo", from:"from", base:"Tour", quote:"5 or more guests: we send a quote", who:"Your guide", whoDuo:"Ken and Janna", whoFr:"Janna (French)", whoEn:"Ken or Janna, confirmed by us", filmWarn:"The film option needs Ken. For a French tour, add Duo so both of us come.", friend:"A friend", other:"Other", err:"Please fill in the fields marked *", ready:"Your request is ready", readyP:"Send it to us by email. We reply within 24 hours with the plan and your payment link.", open:"Open in my email app", copy:"Copy the request", copied:"Copied", addr:"Or send it to:", edit:"Edit my request", dlTour:"Tour", ownArea:"Your own day: Kanagawa or Tokyo?", quote15:"More than 15 guests: we send a quote", grp:"Group", duoIncl:"Duo (included from 11)", half:"half day", full:"full day", min:"group minimum"},
+ fr:{g12:"1–2 pers.", g34:"3–4 pers.", book:"Réserver cette visite", hours:"Horaires", walk:"Marche", kan:"Kamakura, Yokohama", tok:"Tokyo", from:"dès", base:"Visite", quote:"5 personnes ou plus : nous envoyons un devis", who:"Votre guide", whoDuo:"Ken et Janna", whoFr:"Janna (français)", whoEn:"Ken ou Janna, confirmé par nous", filmWarn:"L’option film demande la présence de Ken. Pour une visite en français, ajoutez Duo pour que nous venions tous les deux.", friend:"Un ami", other:"Autre", err:"Merci de remplir les champs marqués *", ready:"Votre demande est prête", readyP:"Envoyez-la-nous par e-mail. Nous répondons sous 24 h avec le programme et votre lien de paiement.", open:"Ouvrir dans ma messagerie", copy:"Copier la demande", copied:"Copié", addr:"Ou envoyez-la à :", edit:"Modifier ma demande", dlTour:"Visite", ownArea:"Journée sur mesure : Kanagawa ou Tokyo ?", quote15:"Plus de 15 personnes : nous envoyons un devis", grp:"Groupe", duoIncl:"Duo (inclus dès 11)", half:"demi-journée", full:"journée", min:"minimum groupe"}
+};
+const yen = n => "¥" + n.toLocaleString("en-US");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const both = o => typeof o === "string" ? esc(o) : `<span class="en">${esc(o.en)}</span><span class="fr">${esc(o.fr)}</span>`;
+const $ = id => document.getElementById(id);
+let lang = "en";
+
+function priceBlock(t){
+ const row = (lab, p) => `<div><small>${both(lab)}</small><b>${yen(p)}</b></div>`;
+ if(!t.custom) return `<div class="price">${row(L(T.en.g12,T.fr.g12),t.p[0])}${row(L(T.en.g34,T.fr.g34),t.p[1])}</div>`;
+ return `<div class="price"><div><small>${both(L(T.en.kan,T.fr.kan))}</small><b>${both(L("from "+yen(t.p[0]),"dès "+yen(t.p[0])))}</b></div><div><small>${both(L(T.en.tok,T.fr.tok))}</small><b>${both(L("from "+yen(t.p2[0]),"dès "+yen(t.p2[0])))}</b></div></div>`;
+}
+$("tickets").innerHTML = TOURS.map(t => `<article class="ticket" style="--c:${t.custom ? "#6b5aa8" : C[t.area]}">
+ <div class="stub"><span>${t.custom ? both(L("Tailor-made","Sur mesure")) : both(AREA[t.area])}</span></div>
+ <div class="tbody"><img class="timg" src="img/${t.img}" alt="${esc(t.alt)}" loading="lazy" width="750" height="1000"><h3>${both(t.t)}</h3><p>${both(t.d)}</p>
+ <ol class="stops">${t.s.map(x => `<li>${both(x)}</li>`).join("")}</ol>
+ <div class="tmeta"><span>${both(L(T.en.hours,T.fr.hours))}: <b>${t.time}</b></span><span>${both(L(T.en.walk,T.fr.walk))}: <b>${both(t.w)}</b></span></div>
+ ${priceBlock(t)}
+ <a class="btn" href="#book" data-tour="${t.id}">${both(L(T.en.book,T.fr.book))}</a></div></article>`).join("");
+
+function fillSelects(){
+ const sel = $("tour"), cur = sel.value;
+ sel.innerHTML = TOURS.map(t => `<option value="${t.id}">${esc(t.t[lang])} (${esc(t.custom ? lang==="fr" ? "sur mesure" : "tailor-made" : AREA[t.area][lang])})</option>`).join("");
+ if(cur) sel.value = cur;
+ $("src-friend").textContent = T[lang].friend; $("src-other").textContent = T[lang].other;
+}
+function setLang(l){
+ lang = l; document.documentElement.dataset.lang = l; document.documentElement.lang = l;
+ $("l-en").setAttribute("aria-pressed", l==="en"); $("l-fr").setAttribute("aria-pressed", l==="fr");
+ try{localStorage.setItem("duo-lang", l)}catch(e){}
+ fillSelects(); update();
+}
+function guests(){ return Math.max(0, +$("adults").value || 0) + Math.max(0, +$("kids").value || 0); }
+function calc(){
+ const t = TOURS.find(x => x.id === $("tour").value) || TOURS[0];
+ const n = guests(), lines = [];
+ $("lenrow").hidden = n < 5 || n > 15;
+ if(n > 15) return {t, total:null, lines, n};
+ let total;
+ if(n >= 5){
+  const half = $("len-half").checked;
+  const per = (half ? 5000 : 8000) + (t.area === "tokyo" && !t.custom ? 1000 : 0);
+  const min = half ? 30000 : 55000;
+  total = Math.max(per * n, min);
+  lines.push([`${T[lang].grp}, ${half ? T[lang].half : T[lang].full}: ${n} × ${yen(per)}`, per * n]);
+  if(per * n < min) lines.push([T[lang].min, min - per * n]);
+  if(n >= 11) lines.push([T[lang].duoIncl, 0]);
+  else if($("o-duo").checked){ total += 12000; lines.push(["Duo", 12000]); }
+ } else {
+  total = n <= 2 ? t.p[0] : t.p[1];
+  lines.push([T[lang].dlTour + (t.custom ? " (" + T[lang].from + ")" : ""), total]);
+  if($("o-duo").checked){ total += 12000; lines.push(["Duo", 12000]); }
+ }
+ if($("o-film").checked){ total += 15000; lines.push([lang==="fr" ? "Film et photos" : "Film and photos", 15000]); }
+ if($("o-dinner").checked){ total += 15000; lines.push([lang==="fr" ? "Dîner" : "Dinner", 15000]); }
+ return {t, total, lines, n};
+}
+function whoText(){
+ const fr = $("tl-fr").checked, duo = $("o-duo").checked || guests() >= 11;
+ return duo ? T[lang].whoDuo : fr ? T[lang].whoFr : T[lang].whoEn;
+}
+function update(){
+ const r = calc();
+ $("total").textContent = r.total === null ? (lang==="fr" ? "Sur devis" : "On quote") : (r.t.custom ? T[lang].from + " " : "") + yen(r.total);
+ $("lines").innerHTML = r.total === null ? `<dt>${esc(T[lang].quote15)}</dt><dd></dd>` : r.lines.map(([k,v]) => `<dt>${esc(k)}</dt><dd>${yen(v)}</dd>`).join("");
+ $("who").innerHTML = `${esc(T[lang].who)}: <b>${esc(whoText())}</b>`;
+ const w = $("warn"), needWarn = $("o-film").checked && $("tl-fr").checked && !$("o-duo").checked;
+ w.hidden = !needWarn; w.textContent = needWarn ? T[lang].filmWarn : "";
+}
+function requestText(){
+ const r = calc(), v = id => $(id).value.trim();
+ const walk = document.querySelector('input[name="walk"]:checked').value;
+ const opts = [["o-duo","Duo"],["o-film","Film & photos"],["o-dinner","Dinner"]].filter(([id]) => $(id).checked).map(([,n]) => n).join(", ") || "none";
+ return ["Duo Japan booking request","",
+  "Tour: " + r.t.t.en, "Date: " + v("date") + (v("date2") ? " (backup " + v("date2") + ")" : ""),
+  "Guests: " + v("adults") + " adults, " + v("kids") + " children", "Tour language: " + document.querySelector('input[name="tl"]:checked').value,
+  "Options: " + opts, "Length: " + (r.n >= 5 ? ($("len-half").checked ? "half day (group)" : "full day (group)") : "full day (private)"), "Walking: " + walk, "Estimate: " + (r.total === null ? "quote (16+ guests)" : yen(r.total)), "",
+  "Name: " + v("name"), "Email: " + v("email"), "WhatsApp: " + (v("wa") || "-"), "Staying at: " + (v("hotel") || "-"),
+  "Diet: " + (v("diet") || "-"), "Requests: " + (v("req") || "-"), "Found us via: " + $("src").value].join("\n");
+}
+document.addEventListener("click", e => {
+ const b = e.target.closest("[data-tour]"); if(b){ $("tour").value = b.dataset.tour; update(); }
+ const l = e.target.closest("[data-l]"); if(l) setLang(l.dataset.l);
+});
+$("f").addEventListener("input", update);
+$("f").addEventListener("change", update);
+$("f").addEventListener("submit", e => {
+ e.preventDefault();
+ const bad = ["date","name","email","adults"].filter(id => !$(id).value.trim());
+ if(!/^\S+@\S+\.\S+$/.test($("email").value.trim()) && !bad.includes("email")) bad.push("email");
+ if(!$("agree").checked) bad.push("agree");
+ ["date","name","email","adults"].forEach(id => $(id).setAttribute("aria-invalid", bad.includes(id)));
+ if(bad.length){ $("err").textContent = T[lang].err; return; }
+ $("err").textContent = "";
+ const txt = requestText(), subj = "Booking request - " + $("name").value.trim() + " - " + $("date").value;
+ const box = $("formbox"), form = $("f");
+ form.hidden = true;
+ const d = document.createElement("div"); d.className = "done"; d.id = "done";
+ d.innerHTML = `<h3>${esc(T[lang].ready)}</h3><p>${esc(T[lang].readyP)}</p>
+  <p><a class="btn" id="mailto" href="mailto:${EMAIL}?subject=${encodeURIComponent(subj)}&body=${encodeURIComponent(txt)}">${esc(T[lang].open)}</a></p>
+  <p>${esc(T[lang].addr)} <b>${EMAIL}</b></p><pre id="reqtxt"></pre>
+  <div class="cta" style="margin-top:0"><button type="button" class="btn ghost" id="copy">${esc(T[lang].copy)}</button><button type="button" class="btn ghost" id="back">${esc(T[lang].edit)}</button></div>`;
+ box.appendChild(d); $("reqtxt").textContent = txt;
+ $("copy").onclick = async () => { try{ await navigator.clipboard.writeText(txt); $("copy").textContent = T[lang].copied; }catch(err){ const r = document.createRange(); r.selectNodeContents($("reqtxt")); const s = getSelection(); s.removeAllRanges(); s.addRange(r); } };
+ $("back").onclick = () => { d.remove(); form.hidden = false; };
+ d.scrollIntoView({block:"start"});
+});
+$("mail").textContent = EMAIL; $("mail2").textContent = EMAIL;
+const today = new Date(); const pad = n => String(n).padStart(2,"0");
+const min = `${today.getFullYear()}-${pad(today.getMonth()+1)}-${pad(today.getDate())}`;
+$("date").min = min; $("date2").min = min;
+let start = "en";
+try{ start = localStorage.getItem("duo-lang") || ((navigator.language || "").toLowerCase().startsWith("fr") ? "fr" : "en"); }catch(e){ start = (navigator.language || "").toLowerCase().startsWith("fr") ? "fr" : "en"; }
+setLang(start === "fr" ? "fr" : "en");
+}
+</script>
+</body>
+</html>
